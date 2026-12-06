@@ -1,0 +1,17 @@
+{
+    "version":  "1.4.0",
+    "launcherVersion":  "1.4.0",
+    "gameVersion":  "1.62.3.3",
+    "downloadUrl":  "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.0/GamerZone_Launcher_v1.4.0_Portable.zip",
+    "launcherDownloadUrl":  "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.0/GamerZone_Launcher_v1.4.0_Portable.zip",
+    "installerUrl":  "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.0/GamerZone_Launcher_v1.4.0_Portable.zip",
+    "sha256":  "40B7FCC51F600F0A06895FEEFE33D0070C7891C2CDA4698AF437A7D98D86CD9C",
+    "mandatory":  true,
+    "minimumLauncherVersion":  "1.0.0",
+    "releaseNotes":  [
+                         "Launcher v1.4.0: Obfuscar IL \u0026 String Protection + ECDSA P-256 Authority Pinning",
+                         "Dynamic Challenge-Response winmm.dll Runtime Injection (V26 Convoy Live Exhaust \u0026 Tire Smoke Sync + Low-End PC Optimization)",
+                         "Hidden ModVault \u0026 Offline ECDSA Anti-Rollback Ticket Support for ETS2 1.62.3.3s",
+                         "Dual-Bucket Cloudflare R2 Game \u0026 Mod File Downloader"
+                     ]
+}
