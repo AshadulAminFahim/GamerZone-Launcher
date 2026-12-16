@@ -1,18 +1,18 @@
 {
-    "version": "1.4.1",
-    "launcherVersion": "1.4.1",
+    "version": "1.4.2",
+    "launcherVersion": "1.4.2",
     "gameVersion": "1.62.3.3",
-    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.1/GamerZone_Launcher_Setup_v1.4.1.exe",
-    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.1/GamerZone_Launcher_Setup_v1.4.1.exe",
-    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.1/GamerZone_Launcher_Setup_v1.4.1.exe",
-    "sha256": "9D9AC36B320206C25540411D75635AA0DFAC878E6177C042CFE4788DEB410B56",
+    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.2/GamerZone_Launcher_Setup_v1.4.2.exe",
+    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.2/GamerZone_Launcher_Setup_v1.4.2.exe",
+    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.2/GamerZone_Launcher_Setup_v1.4.2.exe",
+    "sha256": "F6FF88E743AFD7B0F0484B30698F9920C9FBD77BBFFD355CBDC23B6B4D099CEE",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
-        "Launcher v1.4.1: Official Windows Setup installer with Desktop shortcut & Uninstaller",
+        "Launcher v1.4.2: Official Windows Setup installer with Desktop shortcut & Uninstaller",
         "Crystal Clear Glass overhaul for Dark & Light themes with zero milky blur or light bleed",
         "Razor-sharp DirectWrite Grayscale/Ideal font rendering and full Settings Appearance controls",
         "Hardened single-file security bundle with zero exposed DLLs, secrets, or PDB symbols"
     ],
-    "signature": "707c2f8a0ccdcd019d0a6c8a7d923e1f5118c916a4fffab5a76fa3f4856478ef174b04b51abf149edf6bf5df5e43f14f1fe1b88e48fefb01f36fcee12e3a0bc8"
+    "signature": "5b027fc6c08b2e2fb1c03f286f7109719a2b4db9c0ae5be605c2629994d60aba0fd1161f3ea2bfe23a634fb2f0792b378d53ad1f4a3f145bd68bed2307ed3a43"
 }
