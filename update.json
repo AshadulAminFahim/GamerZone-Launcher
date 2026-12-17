@@ -1,18 +1,18 @@
 {
-    "version": "1.4.2",
-    "launcherVersion": "1.4.2",
+    "version": "1.4.3",
+    "launcherVersion": "1.4.3",
     "gameVersion": "1.62.3.3",
-    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.2/GamerZone_Launcher_Setup_v1.4.2.exe",
-    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.2/GamerZone_Launcher_Setup_v1.4.2.exe",
-    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.2/GamerZone_Launcher_Setup_v1.4.2.exe",
-    "sha256": "F6FF88E743AFD7B0F0484B30698F9920C9FBD77BBFFD355CBDC23B6B4D099CEE",
+    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.3/GamerZone_Launcher_Setup_v1.4.3.exe",
+    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.3/GamerZone_Launcher_Setup_v1.4.3.exe",
+    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.3/GamerZone_Launcher_Setup_v1.4.3.exe",
+    "sha256": "935B032DAD4A20DE65409F89DB59CC004A1D9B7B8557A1F13850C5505CF5100C",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
-        "Launcher v1.4.2: Official Windows Setup installer with Desktop shortcut & Uninstaller",
-        "Crystal Clear Glass overhaul for Dark & Light themes with zero milky blur or light bleed",
-        "Razor-sharp DirectWrite Grayscale/Ideal font rendering and full Settings Appearance controls",
-        "Hardened single-file security bundle with zero exposed DLLs, secrets, or PDB symbols"
+        "Launcher v1.4.3: Map Editor (-edit) Base-Map-Only Mod Isolation + Vault Mod Protection",
+        "Authorized-Only Mod Manager Gate for players with strict SHA-256 verification (Owner role excluded)",
+        "Multi-stage IL string hardening, colliding trampolines, and aggressive XAML-safe minification",
+        "Live Hosted Convoy presence accuracy (Alt+F4 cleanup) and 465-city Discord Rich Presence lookup"
     ],
-    "signature": "5b027fc6c08b2e2fb1c03f286f7109719a2b4db9c0ae5be605c2629994d60aba0fd1161f3ea2bfe23a634fb2f0792b378d53ad1f4a3f145bd68bed2307ed3a43"
+    "signature": "ebf9a129b76a3244e41c1c31bfc863257df6c05d382c9ac38dc453b19a499e5c9d39aa560f5fe3b1521c3b66c7c62aa23fa3779be9589b77f3a71f3c62f17b4c"
 }
