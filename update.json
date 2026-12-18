@@ -5,7 +5,7 @@
     "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.3/GamerZone_Launcher_Setup_v1.4.3.exe",
     "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.3/GamerZone_Launcher_Setup_v1.4.3.exe",
     "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.3/GamerZone_Launcher_Setup_v1.4.3.exe",
-    "sha256": "935B032DAD4A20DE65409F89DB59CC004A1D9B7B8557A1F13850C5505CF5100C",
+    "sha256": "7D76DA5ECCEC70AE26707424E5DE2D327C0D669A0631E6FEFE3AAB4C66818080",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
@@ -14,5 +14,5 @@
         "Multi-stage IL string hardening, colliding trampolines, and aggressive XAML-safe minification",
         "Live Hosted Convoy presence accuracy (Alt+F4 cleanup) and 465-city Discord Rich Presence lookup"
     ],
-    "signature": "ebf9a129b76a3244e41c1c31bfc863257df6c05d382c9ac38dc453b19a499e5c9d39aa560f5fe3b1521c3b66c7c62aa23fa3779be9589b77f3a71f3c62f17b4c"
+    "signature": "ec672f83f6499b8f7aa2ec34c73d1cd67e39497d55be71b0982e2de66994a19c5e6fe23699b0d0cd3326b69c2d90b773c1e1db36fa3ee7aa20609a4395934d9c"
 }
