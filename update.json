@@ -1,18 +1,18 @@
 {
-    "version": "1.4.3",
-    "launcherVersion": "1.4.3",
+    "version": "1.4.4",
+    "launcherVersion": "1.4.4",
     "gameVersion": "1.62.3.3",
-    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.3/GamerZone_Launcher_Setup_v1.4.3.exe",
-    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.3/GamerZone_Launcher_Setup_v1.4.3.exe",
-    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.3/GamerZone_Launcher_Setup_v1.4.3.exe",
-    "sha256": "7D76DA5ECCEC70AE26707424E5DE2D327C0D669A0631E6FEFE3AAB4C66818080",
+    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.4/GamerZone_Launcher_Setup_v1.4.4.exe",
+    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.4/GamerZone_Launcher_Setup_v1.4.4.exe",
+    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.4/GamerZone_Launcher_Setup_v1.4.4.exe",
+    "sha256": "882E667658AFB6983000A56ECB89DA69F7CC2A4844002B2FA57EE4A2D6C3EA91",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
-        "Launcher v1.4.3: Map Editor (-edit) Base-Map-Only Mod Isolation + Vault Mod Protection",
-        "Authorized-Only Mod Manager Gate for players with strict SHA-256 verification (Owner role excluded)",
-        "Multi-stage IL string hardening, colliding trampolines, and aggressive XAML-safe minification",
-        "Live Hosted Convoy presence accuracy (Alt+F4 cleanup) and 465-city Discord Rich Presence lookup"
+        "Launcher v1.4.4: Fresh signed R2 WinMM runtime verification in online mode (blocks stale cache/gateway fallback while preserving authorized offline mode)",
+        "Security & stability: Trusted-origin Voice WebView2 microphone check, hardened updater path/no-cache checks, post-close tray/window crash fixes, and bounded shutdown cleanup",
+        "Owner role controls (Player only / Remove all access) and Owner local mod discovery",
+        "Live Hosted Convoy presence accuracy, 465-city Discord Rich Presence, and unified Smart Log"
     ],
-    "signature": "ec672f83f6499b8f7aa2ec34c73d1cd67e39497d55be71b0982e2de66994a19c5e6fe23699b0d0cd3326b69c2d90b773c1e1db36fa3ee7aa20609a4395934d9c"
+    "signature": "52cb0f91572ae3dd5b9034bb973b9948a1510671a8d4fb3c373e7bc3fd0826c40a381b898fbdc470e33e96b89aacfdc1b8a68b30a1986b51483a36257de05057"
 }
