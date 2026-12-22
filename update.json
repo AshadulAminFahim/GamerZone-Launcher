@@ -1,18 +1,18 @@
 {
-    "version": "1.4.5",
-    "launcherVersion": "1.4.5",
+    "version": "1.4.6",
+    "launcherVersion": "1.4.6",
     "gameVersion": "1.62.3.3",
-    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.5/GamerZone_Launcher_Setup_v1.4.5.exe",
-    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.5/GamerZone_Launcher_Setup_v1.4.5.exe",
-    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.5/GamerZone_Launcher_Setup_v1.4.5.exe",
-    "sha256": "1030739FEB9FD39FE8A5D4DD8EACC48F9D527A96087E0A6F744015BBF30ADDA9",
+    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.6/GamerZone_Launcher_Setup_v1.4.6.exe",
+    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.6/GamerZone_Launcher_Setup_v1.4.6.exe",
+    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.6/GamerZone_Launcher_Setup_v1.4.6.exe",
+    "sha256": "6BF81C679A24DCA47771CF4390D75105B4913246625B47F54388728CEE1C7B21",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
-        "Launcher v1.4.5: Fresh signed R2 WinMM runtime verification in online mode (blocks stale cache/gateway fallback while preserving authorized offline mode)",
-        "Security & stability: Trusted-origin Voice WebView2 microphone check, hardened updater path/no-cache checks, post-close tray/window crash fixes, and bounded shutdown cleanup",
-        "Owner role controls (Player only / Remove all access) and Owner local mod discovery",
-        "Live Hosted Convoy presence accuracy, 465-city Discord Rich Presence, and unified Smart Log"
+        "Launcher v1.4.6: Hardened non-C: vault storage (Hidden+System X:\\\\GZData-xxxxxx layout with same-volume instant migration, zero re-download) and NTFS ACL accidental-delete protection (per-file sealing with zero WinMM cache invalidation)",
+        "Storage optimization: Automatic orphan .dat & stale temp/migrating garbage collector (reclaims unused gigabytes automatically while strictly preserving active packs and offline pass .op)",
+        "Reliability & safety: Drive-offline pointer protection (never overwrites pointer or forces re-download when a drive is disconnected), flush-to-disk drive moves, working Cancel button, and redacted launcher logs",
+        "Maintenance CLI support (--unseal-vault / --purge-vault) plus all v1.4.5 R2 WinMM verification, Owner mod_access controls, and Hosted Convoy features"
     ],
-    "signature": "59f48cca8083b13c2523ca829dbb9fa5530209fd81580c38af324b8836cf7a6a34c6aa615cede9ed600190654058b2c6f3d20b1f6729e3f8fac3d379f58191eb"
+    "signature": "969bdb0ff5ab6df538f0aaf100d49e01e5bcf94cdedc6bd31d40cea2bed17fa843e25fc0b48d90de9e4d239a765c15d8080814745769c0dbe6235c537288113b"
 }
