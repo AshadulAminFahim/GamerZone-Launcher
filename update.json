@@ -1,18 +1,18 @@
 {
-    "version": "1.4.6",
-    "launcherVersion": "1.4.6",
+    "version": "1.4.7",
+    "launcherVersion": "1.4.7",
     "gameVersion": "1.62.3.3",
-    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.6/GamerZone_Launcher_Setup_v1.4.6.exe",
-    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.6/GamerZone_Launcher_Setup_v1.4.6.exe",
-    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.6/GamerZone_Launcher_Setup_v1.4.6.exe",
-    "sha256": "6BF81C679A24DCA47771CF4390D75105B4913246625B47F54388728CEE1C7B21",
+    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.7/GamerZone_Launcher_Setup_v1.4.7.exe",
+    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.7/GamerZone_Launcher_Setup_v1.4.7.exe",
+    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.7/GamerZone_Launcher_Setup_v1.4.7.exe",
+    "sha256": "A4B064E23A1A2CB566E7249FE1309A369B0E1E46E5275AA4C102833E795CEA95",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
-        "Launcher v1.4.6: Hardened non-C: vault storage (Hidden+System X:\\\\GZData-xxxxxx layout with same-volume instant migration, zero re-download) and NTFS ACL accidental-delete protection (per-file sealing with zero WinMM cache invalidation)",
-        "Storage optimization: Automatic orphan .dat & stale temp/migrating garbage collector (reclaims unused gigabytes automatically while strictly preserving active packs and offline pass .op)",
-        "Reliability & safety: Drive-offline pointer protection (never overwrites pointer or forces re-download when a drive is disconnected), flush-to-disk drive moves, working Cancel button, and redacted launcher logs",
-        "Maintenance CLI support (--unseal-vault / --purge-vault) plus all v1.4.5 R2 WinMM verification, Owner mod_access controls, and Hosted Convoy features"
+        "Launcher v1.4.7: Full bug-audit hardening (B1-B14) \u2014 non-C: X:\\\\GZData-xxxxxx Hidden+System vault with zero-redownload migration, NTFS ACL delete-protection, and automatic orphan .dat cleanup",
+        "Reliability fixes: Prevent silent master-key reset on offline/missing vault folders, guard ClearModData against background GZV2 upgrades, share HttpClient in Ets2DocumentPackageService, and store UTC LastUpdateCheck",
+        "Lifecycle & hygiene: IDisposable cleanup for held vault container handles, removed dead sync-over-async login wrapper, redacted mod names in launcher.log, and working migration Cancel button",
+        "Maintenance CLI (--unseal-vault / --purge-vault) plus R2 WinMM verification, Owner mod_access controls, and Hosted Convoy features"
     ],
-    "signature": "969bdb0ff5ab6df538f0aaf100d49e01e5bcf94cdedc6bd31d40cea2bed17fa843e25fc0b48d90de9e4d239a765c15d8080814745769c0dbe6235c537288113b"
+    "signature": "903303bfa654b98064cb18d53268cb44a16fe0142f0a57d1af46a82b361a45a7c003c945731157fc4c94ede1a445d4ae71779ff781aeff6a7edcd74c5e807f94"
 }
