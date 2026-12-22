@@ -1,18 +1,17 @@
 {
-    "version": "1.4.7",
-    "launcherVersion": "1.4.7",
+    "version": "1.4.8",
+    "launcherVersion": "1.4.8",
     "gameVersion": "1.62.3.3",
-    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.7/GamerZone_Launcher_Setup_v1.4.7.exe",
-    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.7/GamerZone_Launcher_Setup_v1.4.7.exe",
-    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.7/GamerZone_Launcher_Setup_v1.4.7.exe",
-    "sha256": "A4B064E23A1A2CB566E7249FE1309A369B0E1E46E5275AA4C102833E795CEA95",
+    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.8/GamerZone_Launcher_Setup_v1.4.8.exe",
+    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.8/GamerZone_Launcher_Setup_v1.4.8.exe",
+    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.8/GamerZone_Launcher_Setup_v1.4.8.exe",
+    "sha256": "AC4E0949220654A2904AD7F3932499A985E39A685C87C51571B9D13F2987773D",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
-        "Launcher v1.4.7: Full bug-audit hardening (B1-B14) \u2014 non-C: X:\\\\GZData-xxxxxx Hidden+System vault with zero-redownload migration, NTFS ACL delete-protection, and automatic orphan .dat cleanup",
-        "Reliability fixes: Prevent silent master-key reset on offline/missing vault folders, guard ClearModData against background GZV2 upgrades, share HttpClient in Ets2DocumentPackageService, and store UTC LastUpdateCheck",
-        "Lifecycle & hygiene: IDisposable cleanup for held vault container handles, removed dead sync-over-async login wrapper, redacted mod names in launcher.log, and working migration Cancel button",
-        "Maintenance CLI (--unseal-vault / --purge-vault) plus R2 WinMM verification, Owner mod_access controls, and Hosted Convoy features"
+        "Launcher v1.4.8: Fixed Voice Moderation & Server Mode HWID mismatch (now authenticates with MachineGuid HWID matching Auth Worker binding instead of MD5 device GUID)",
+        "Added structured diagnostic logging for Voice Moderation text commands and tightened embedded voice bridge WebView2 loopback microphone permission check to exact port",
+        "Bundled updated WinMM runtime (v1.62.3.3s brake slider scale 150%=3.00, r_buffer_page_size/averaging default OFF, Live Watch OFF total shutoff, 1.62 passing-traffic red blind-spot indicators)"
     ],
-    "signature": "903303bfa654b98064cb18d53268cb44a16fe0142f0a57d1af46a82b361a45a7c003c945731157fc4c94ede1a445d4ae71779ff781aeff6a7edcd74c5e807f94"
+    "signature": "cf19dab88f51b9cda6a37f7d11b18a5aac515e708334026c001c20375f8fe20bdb7dd1b883457fb330797c60b2be9941845b564e20ec4d76107648524d58500e"
 }
