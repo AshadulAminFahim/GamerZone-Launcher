@@ -1,18 +1,18 @@
 {
-    "version": "1.4.4",
-    "launcherVersion": "1.4.4",
+    "version": "1.4.5",
+    "launcherVersion": "1.4.5",
     "gameVersion": "1.62.3.3",
-    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.4/GamerZone_Launcher_Setup_v1.4.4.exe",
-    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.4/GamerZone_Launcher_Setup_v1.4.4.exe",
-    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.4/GamerZone_Launcher_Setup_v1.4.4.exe",
-    "sha256": "882E667658AFB6983000A56ECB89DA69F7CC2A4844002B2FA57EE4A2D6C3EA91",
+    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.5/GamerZone_Launcher_Setup_v1.4.5.exe",
+    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.5/GamerZone_Launcher_Setup_v1.4.5.exe",
+    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.5/GamerZone_Launcher_Setup_v1.4.5.exe",
+    "sha256": "1030739FEB9FD39FE8A5D4DD8EACC48F9D527A96087E0A6F744015BBF30ADDA9",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
-        "Launcher v1.4.4: Fresh signed R2 WinMM runtime verification in online mode (blocks stale cache/gateway fallback while preserving authorized offline mode)",
+        "Launcher v1.4.5: Fresh signed R2 WinMM runtime verification in online mode (blocks stale cache/gateway fallback while preserving authorized offline mode)",
         "Security & stability: Trusted-origin Voice WebView2 microphone check, hardened updater path/no-cache checks, post-close tray/window crash fixes, and bounded shutdown cleanup",
         "Owner role controls (Player only / Remove all access) and Owner local mod discovery",
         "Live Hosted Convoy presence accuracy, 465-city Discord Rich Presence, and unified Smart Log"
     ],
-    "signature": "52cb0f91572ae3dd5b9034bb973b9948a1510671a8d4fb3c373e7bc3fd0826c40a381b898fbdc470e33e96b89aacfdc1b8a68b30a1986b51483a36257de05057"
+    "signature": "59f48cca8083b13c2523ca829dbb9fa5530209fd81580c38af324b8836cf7a6a34c6aa615cede9ed600190654058b2c6f3d20b1f6729e3f8fac3d379f58191eb"
 }
