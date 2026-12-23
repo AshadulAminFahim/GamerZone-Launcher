@@ -13,5 +13,5 @@
         "Added structured diagnostic logging for Voice Moderation text commands and tightened embedded voice bridge WebView2 loopback microphone permission check to exact port",
         "Bundled updated WinMM runtime (v1.62.3.3s brake slider scale 150%=3.00, r_buffer_page_size/averaging default OFF, Live Watch OFF total shutoff, 1.62 passing-traffic red blind-spot indicators)"
     ],
-    "signature": "d87f9d64958a89f6e6aa954e566b97e15c0f8f651919f3a24e200ca1570f6dad50e586480159188f03672e65c63266bde6ff5da05e5cd916809b1f2ef4b60999"
+    "signature": "c40e3800a4316e10fe3f12e2c6e028ac3606b82ee3b87cff0be7deb44228953c3d7f1bba8f4a1aa4060b5bb0f8c88d88098fefb72895c6857ee2a2f82366682e"
 }
