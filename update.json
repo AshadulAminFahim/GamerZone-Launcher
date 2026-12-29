@@ -1,17 +1,17 @@
 {
-    "version": "1.4.11",
-    "launcherVersion": "1.4.11",
+    "version": "1.4.12",
+    "launcherVersion": "1.4.12",
     "gameVersion": "1.62.3.3",
-    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.11/GamerZone_Launcher_Setup_v1.4.11.exe",
-    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.11/GamerZone_Launcher_Setup_v1.4.11.exe",
-    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.11/GamerZone_Launcher_Setup_v1.4.11.exe",
-    "sha256": "81A201E54DE4F85E090C320EBA80919AE36AED23D4A648B75D58A55A0154D804",
+    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.12/GamerZone_Launcher_Setup_v1.4.12.exe",
+    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.12/GamerZone_Launcher_Setup_v1.4.12.exe",
+    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.12/GamerZone_Launcher_Setup_v1.4.12.exe",
+    "sha256": "F8DDD2221F9FF3683B54E0F737A309F5D7CC9ABB88C00809EA869E865AEF3F9A",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
-        "Launcher v1.4.11: Fixed Voice Moderation & Server Mode HWID mismatch (now authenticates with MachineGuid HWID matching Auth Worker binding instead of MD5 device GUID)",
+        "Launcher v1.4.12: Fixed Voice Moderation & Server Mode HWID mismatch (now authenticates with MachineGuid HWID matching Auth Worker binding instead of MD5 device GUID)",
         "Added structured diagnostic logging for Voice Moderation text commands and tightened embedded voice bridge WebView2 loopback microphone permission check to exact port",
         "Bundled updated WinMM runtime (v1.62.3.3s brake slider scale 150%=3.00, r_buffer_page_size/averaging default OFF, Live Watch OFF total shutoff, 1.62 passing-traffic red blind-spot indicators)"
     ],
-    "signature": "c40e3800a4316e10fe3f12e2c6e028ac3606b82ee3b87cff0be7deb44228953c3d7f1bba8f4a1aa4060b5bb0f8c88d88098fefb72895c6857ee2a2f82366682e"
+    "signature": "8f2d61e3d826b88de6460182d3f13b4dff0ec7a13455e2eb365640ba948e17aacd31b99393d0ffc6eb609e64e030ce3daeac4526e74fec4e4322b721e5463b81"
 }
