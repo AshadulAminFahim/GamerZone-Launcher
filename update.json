@@ -1,17 +1,17 @@
 {
-    "version": "1.4.18",
-    "launcherVersion": "1.4.18",
+    "version": "1.4.19",
+    "launcherVersion": "1.4.19",
     "gameVersion": "1.62.3.3",
-    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.18/GamerZone_Launcher_Setup_v1.4.18.exe",
-    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.18/GamerZone_Launcher_Setup_v1.4.18.exe",
-    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.18/GamerZone_Launcher_Setup_v1.4.18.exe",
-    "sha256": "A567FC3A509C105BA93FB8348DC781244C24F2EB5E2007CC322917128C741D41",
+    "downloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.19/GamerZone_Launcher_Setup_v1.4.19.exe",
+    "launcherDownloadUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.19/GamerZone_Launcher_Setup_v1.4.19.exe",
+    "installerUrl": "https://github.com/AshadulAminFahim/GamerZone-Launcher/releases/download/v1.4.19/GamerZone_Launcher_Setup_v1.4.19.exe",
+    "sha256": "D4D3BB85DE93CC85A7B55D6FE6FB72034814A26ABC40C50D3552CFA9852A3410",
     "mandatory": true,
     "minimumLauncherVersion": "1.0.0",
     "releaseNotes": [
-        "Launcher v1.4.18: Fixed startup 'Content storage index is temporarily locked or unreadable' crash with cross-process vault index locking, shared-read retry backoff, safe backup recovery, durable WriteThrough index saves, and non-crashing startup handling",
-        "Refined Owner-only local Vault test workflow: local GZ_Mod_File_Manager deploys stay active for Owner without uploading to R2, and graduate cleanly to R2-synced Convoy SEED state with zero re-download once uploaded; normal player accounts keep strict R2 verification",
-        "Fixed Mod Access role preservation across 60s session polls and pre-launch sync, and ensured locally unwrapped Cover mods are immediately NTFS-sealed"
+        "Launcher v1.4.19: Added safe manifest-driven Auto-Prune \u2014 obsolete .scs mods removed from the ECDSA-signed R2 manifest are automatically removed from players' Hidden Mod Vaults (and safely backed up if duplicated in Documents\\\\mod\\\\) to free disk space and stop stale WinMM reporting",
+        "Strict Auto-Prune safety guards: never prunes when manifest fetch/signature fails or public manifest is empty, defers cleanly while ETS2 is running, skips hardcoded candidate probing when signed manifest succeeds, and preserves Owner's local test deploys",
+        "Includes all v1.4.18 vault index cross-process Mutex locking, retry backoff, and durable WriteThrough index save fixes"
     ],
-    "signature": "4fbea553f2e6a2f77f9e438c9935ffd590c29639b0c54f395f2175073fa92ef5c826dc37a899ecf9c8b00ee50062480596882c7efd95ca492df008ecee526951"
+    "signature": "91b3a79b4f425cea078cdca61fc5beccb6617e6ae63b3a141f2fe44a5b552b31f1170dfbb3d1f5d66313452690e10b99f47ad85833ee7a2cdd03ca96dfeb9c9e"
 }
